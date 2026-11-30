@@ -1,8 +1,10 @@
 # CV Shield
 
+> **English summary:** CV Shield is a Python tool that analyzes PDF resumes and flags content that may try to manipulate AI hiring systems, using suspicious phrases, hidden text detection and an LLM review. It includes a FastAPI API, n8n workflows, batch analysis and 153 automated tests. The final decision is always made by a person.
+
 CV Shield é uma ferramenta em Python que analisa currículos em PDF e detecta conteúdo suspeito que possa tentar manipular sistemas de recrutamento com IA.
 
-O projeto foi criado como projeto de portfólio, com foco em Python, IA, automação e análise de documentos.
+É um projeto de portfólio com foco em Python, IA, automação e análise de documentos.
 
 ## Demo
 
@@ -75,6 +77,10 @@ O script de linha de comando, a API e o lote de currículos usam a mesma funçã
 ## Início Rápido
 
 ```powershell
+git clone https://github.com/rafaelalsilveira/cv-shield.git
+cd cv-shield
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 Copy-Item .env.example .env
 python -m uvicorn src.api:app --reload
